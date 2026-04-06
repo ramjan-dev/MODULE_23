@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            border: 2px solid #d60a0a;
+            margin: 2px;
+        }
+
+        section {
+            border: 2px solid #058b3f;
+            margin: 2px;
+        }
+
+        object {
+            border: 2px solid #fc00e7;
+            margin: 2px;
+        }
+
+        li {
+            border: 2px solid #d60a0a;
+            margin: 2px;
+        }
+    </style>
+</head>
+
+<body id=" body">
+    <h1>Explore Event bubble</h1>
+    <section>
+        <h3>list of things</h3>
+        <ol id=" item-list">
+            <li id="item-1">Lorem, ipsum.</li>
+            <li id="item-2">Laboriosam, mollitia.</li>
+            <li id="item-3">Atque, dolorem.</li>
+            <li id="item-4">Corrupti, similique!</li>
+            <li id="item-5">Qui, placeat?</li>
+            <li id="item-6">Amet, harum.</li>
+        </ol>
+    </section>
+    <script id=" list -container">
+
+        //  list item 2 click handler
+        document.getElementById('item-2')
+            .addEventListener('click', function (event) {
+                console.log('item 2 clicked');
+                event.stopPropagation ()
+            })
+        // ol click handler
+        document.getElementById('item-2')
+            .addEventListener('click', function () {
+                console.log('ol clicked')
+            })
+        // section click handler
+        document.getElementById('list -container')
+            .addEventListener('click', function () {
+                console.log(' section clicked')
+            })
+        // section click handler
+        document.getElementById('body')
+            .addEventListener('click', function () {
+                console.log(' body clicked')
+            })
+
+    </script>
+</body>
+
+</html>
